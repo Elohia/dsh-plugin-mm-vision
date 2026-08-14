@@ -1,6 +1,6 @@
 {
   "name": "dsh-plugin-mm-vision",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "mm-vision (通感编码器) for DeepSeek Harness — give any text-only LLM the ability to see images via structured spatial text encoding. Registers the mm_vision tool.",
   "type": "module",
   "main": "lib/index.js",
@@ -12,6 +12,7 @@
   "files": [
     "lib",
     "scripts",
+    "cordis.patch.yml",
     "README.md",
     "LICENSE"
   ],
