@@ -1,0 +1,8 @@
+# dsh-plugin-mm-vision — DeepSeek Harness 插件配置层
+# 安装后向 host 组合插入 mm-vision 行，注册 mm_vision 模型工具。
+# 可选 config 覆盖项（与 core.js loadConfig 同字段）：
+#   model / baseUrl / apiKey / mode / maxTokens / cacheTTL / cacheMax / dotMatrix / dotWidth / dotHeight / dotInvert
+# 不配置则从环境变量 / vision-config.json / auth.json 自动解析（见 lib/core.js）。
+- insert:
+    - id: mm-vision
+      name: dsh-plugin-mm-vision
